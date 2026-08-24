@@ -1,0 +1,10 @@
+/bin/
+/.terraform/
+/.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.auto.tfvars
+.env
+.DS_Store
+terraform-provider-autodl

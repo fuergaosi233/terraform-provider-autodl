@@ -1,0 +1,8 @@
+# Obtain the image UUID from AutoDL's public image appendix or private image list.
+image_uuid = "image-replace-me"
+
+# Replace with a reviewed ceiling in the raw units returned as snapshot.payg_price.
+max_payg_price = 1234
+
+# Cost-safe default. Set to "running" only while the inference machine is needed.
+desired_state = "stopped"
